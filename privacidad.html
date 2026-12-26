@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidad en LandRecover</title>
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main class="ancho texto">
+<a class="marca" href="index.html"><img src="img/icono.png" alt="" width="40" height="40">LandRecover</a>
+<h1>Política de privacidad</h1>
+
+<h2>Quién guarda tus datos</h2>
+<p>Responsable: <strong data-cfg="responsable">pendiente de completar antes de abrir el registro</strong>. Contacto: <strong data-cfg="correo">pendiente de completar antes de abrir el registro</strong>.</p>
+
+<h2>Qué datos se recogen</h2>
+<ul>
+<li>Tu correo electrónico.</li>
+<li>La fecha en que te apuntas.</li>
+</ul>
+
+<h2>Para qué se usan</h2>
+<p>Para escribirte sobre LandRecover: los avances del proyecto y cuándo se puedan apuntar fincas. La base legal es tu consentimiento, que puedes retirar cuando quieras.</p>
+
+<h2>Dónde se guardan y quién los ve</h2>
+<p>En una lista de contactos de Brevo (Sendinblue SAS, Francia), el servicio que usamos para guardar los correos y enviar los mensajes. Trata los datos por encargo del responsable, según su <a href="https://www.brevo.com/legal/privacypolicy/">política de privacidad</a>. Tu correo no se publica, no se vende y no se comparte con otros vecinos. La página está alojada en GitHub, que puede registrar tu dirección IP al visitarla.</p>
+
+<h2>Cuánto tiempo</h2>
+<p>Mientras el proyecto siga activo o hasta que pidas que se borren.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes pedir ver, corregir, borrar o llevarte tus datos, limitar su uso u oponerte a él, escribiendo al contacto de arriba. Si crees que no se han tratado bien, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+
+<h2>En tu navegador</h2>
+<p>Esta web no usa cookies ni herramientas de seguimiento.</p>
+</main>
+<script src="js/config.js"></script>
+<script>
+for (const e of document.querySelectorAll('[data-cfg]')) e.textContent = window.LANDRECOVER[e.dataset.cfg] || e.textContent;
+</script>
+</body>
+</html>

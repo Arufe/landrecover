@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LandRecover: juntemos nuestras fincas</title>
+<meta name="description" content="Cambiar fincas entre vecinos para que todos juntemos las nuestras. Deja tu correo y te aviso de los avances.">
+<meta name="theme-color" content="#5FA6C9">
+<link rel="icon" href="img/icono.png">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#correo">Ir al formulario</a>
+
+<header class="portada">
+  <canvas id="campo" aria-hidden="true"></canvas>
+  <nav>
+    <a class="marca" href="#"><img src="img/icono.png" alt="" width="40" height="40">LandRecover</a>
+    <a href="#dudas">Dudas</a>
+  </nav>
+  <div class="titular">
+    <h1><span>¿Y si tus fincas</span> <strong>valieran más juntas?</strong></h1>
+    <p>Quiero que los vecinos podamos cambiar fincas para juntarlas. Deja tu correo y te aviso de los avances.</p>
+    <form id="formulario" novalidate>
+      <div class="linea">
+        <label class="oculto" for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" maxlength="150" placeholder="Tu correo" required>
+        <button class="boton" id="enviar" type="submit">Apuntarme</button>
+      </div>
+      <div class="trampa" aria-hidden="true"><label for="web">No rellenes esto</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+      <p class="error" id="error" role="alert" hidden></p>
+      <p class="nota">Al apuntarte aceptas que guarde tu correo para escribirte sobre LandRecover. <a href="privacidad.html">Privacidad</a></p>
+      <p class="nota" id="aviso" hidden><strong>Página en pruebas:</strong> todavía no se guarda ningún correo.</p>
+    </form>
+    <p class="gracias" id="gracias" tabindex="-1" hidden></p>
+    <noscript><p class="nota">Para apuntarte, activa JavaScript en tu navegador.</p></noscript>
+  </div>
+  <img class="martin" src="img/martin.webp" alt="" width="300" height="560">
+  <button class="mover" id="mover" type="button" hidden>Separar las fincas</button>
+</header>
+
+<main>
+<section class="como">
+  <div class="ancho">
+    <h2>Cambiar fincas para que todos juntemos las nuestras</h2>
+    <p class="entrada">Soy Martín y tengo 50 fincas. La más ancha mide 5 metros. Por separado casi no sirven para nada, y a muchos vecinos les pasa lo mismo. Quiero intentar arreglarlo.</p>
+    <ol>
+      <li><h3>Dejas tu correo</h3><p>Nada más. Todavía no hace falta ningún dato de tus fincas.</p></li>
+      <li><h3>Te cuento los avances</h3><p>Lo que voy aprendiendo al hablar con los vecinos, mirar la normativa y buscar ayudas.</p></li>
+      <li><h3>Te aviso para dar el paso</h3><p>Cuando se puedan apuntar fincas para buscar cambios, te escribiré.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="dudas" id="dudas">
+  <div class="ancho">
+    <h2>Dudas</h2>
+    <div>
+      <details open><summary>¿Me comprometo a algo si dejo mi correo?</summary><p>No. Solo recibirás mensajes sobre LandRecover, y puedes pedir que te borre cuando quieras.</p></details>
+      <details><summary>¿Tengo que dar ya los datos de mis fincas?</summary><p>No. Por ahora basta con el correo. Si más adelante hacen falta, te los pediré y decidirás tú.</p></details>
+      <details><summary>¿Esto cambia algo en el Catastro o en el Registro de la Propiedad?</summary><p>No. LandRecover no es un organismo oficial y apuntarte no tiene ningún efecto legal sobre tus fincas.</p></details>
+      <details><summary>¿Quién ve mi correo?</summary><p>Quien lleva LandRecover. No se publica en la web ni se comparte con otros vecinos.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/vecinos.webp" alt="" width="1120" height="640" loading="lazy">
+  <div class="suelo"><div class="ancho">
+    <span>LandRecover</span>
+    <a href="privacidad.html">Privacidad</a>
+    <a href="#correo">Apuntarme</a>
+  </div></div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/campo.js"></script>
+<script src="js/registro.js"></script>
+</body>
+</html>
