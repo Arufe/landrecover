@@ -40,8 +40,6 @@
     boton.disabled = true;
     boton.textContent = 'Enviando…';
     try {
-      // Los mismos campos que el formulario HTML de Brevo. Sin cabeceras propias,
-      // para que el navegador no haga la petición previa de CORS.
       const r = await fetch(`${cfg.destino}?isAjax=1`, {
         method: 'POST',
         body: new URLSearchParams({ EMAIL: valor, email_address_check: $('web').value, locale: 'es', html_type: 'simple' }),
